@@ -65,7 +65,7 @@ Once the sync process is complete, it will automatically switch to serial monito
 
 If for some reason, you want to see the serial log without flashing the board, you can use this command:
 
-```sh
+```powershell
 Install-Module serial-toys.psm1
 Show-SerialLog
 ```
