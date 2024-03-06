@@ -4,8 +4,8 @@ This page collects documents about the specific modules.
 
 Supported Modules
 
-* [ac_remote](ac_remote) - This presents a simple UI on a touchscreen () to be the remote control unit for a air conditioner.
-* [binary_clock](binary_clock) - This presents a nice little binary clock UI on a touchscreen ().
+* [ac_remote](ac_remote) - This presents a simple UI on a touchscreen (ILI9341 XPT2046) to be the remote control unit for a air conditioner.
+* [binary_clock](binary_clock) - This presents a nice little binary clock UI on a touchscreen (ILI9341 XPT2046).
 * [builtin_button](builtin_button) - This exposes the built in button on many of these development boards to mqtt etc
 * [dht11](dht11) - This reads the temperature and humidity from a DHT11 sensor
 * [dht22](dht22) - This reads the temperature and humidity from a DHT22 sensor
