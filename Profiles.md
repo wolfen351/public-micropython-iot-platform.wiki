@@ -1,7 +1,3 @@
-Profiles
-
-# Introduction
-
 Profiles are a way to define a set of configuration parameters that can be used to configure a module. This is useful when you have a module that can be used in different scenarios, and you want to be able to switch between them easily.
 
 ## Creating a Profile
