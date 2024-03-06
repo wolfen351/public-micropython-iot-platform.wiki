@@ -6,7 +6,7 @@ Please see contents below:
 
 - [Home](Home.md)
 - [Module Development](Module-Development.md)
-- [Profiles](Profiles.md)
+- [Profiles](Profiles)
 - [Wiring](Wiring.md)
 - [Web UI](Web-UI.md)
 - [Serial Monitoring](Serial-Monitoring.md)
