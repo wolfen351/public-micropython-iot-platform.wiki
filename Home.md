@@ -9,3 +9,4 @@ Please see contents below:
 - [Module Development](Module-Development)
 - [Profiles](Profiles)
 - [Web UI](Web-UI)
+- [Logging](Logging)
