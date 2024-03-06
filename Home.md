@@ -8,6 +8,4 @@ Please see contents below:
 - [Getting Started](GettingStarted)
 - [Module Development](Module-Development)
 - [Profiles](Profiles)
-- [Wiring](Wiring)
 - [Web UI](Web-UI)
-- [Serial Monitoring](Serial-Monitoring)
