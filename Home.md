@@ -4,9 +4,9 @@ Here you will find some additional documentation on how to use this platform to 
 
 Please see contents below:
 
-- [Home](Home.md)
-- [Module Development](Module-Development.md)
+- [Home](Home)
+- [Module Development](Module-Development)
 - [Profiles](Profiles)
-- [Wiring](Wiring.md)
-- [Web UI](Web-UI.md)
-- [Serial Monitoring](Serial-Monitoring.md)
+- [Wiring](Wiring)
+- [Web UI](Web-UI)
+- [Serial Monitoring](Serial-Monitoring)
