@@ -1,0 +1,1 @@
+You can access the logs of the system in 2 ways. 
