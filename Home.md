@@ -6,6 +6,7 @@ Please see contents below:
 
 - [Home](Home)
 - [Getting Started](Getting-Started)
+- [Modules](Modules)
 - [Module Development](Module-Development)
 - [Profiles](Profiles)
 - [Web UI](Web-UI)
