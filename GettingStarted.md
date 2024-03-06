@@ -1,5 +1,3 @@
-# Getting Started
-
 This page will help you to get started with the public-micropython-iot-platform. It provides information about the supported hardware and modules, and guides you through the installation process. This includes installing Micropython, selecting or creating a profile, and sending all the required micropython files to the board.
 
 
