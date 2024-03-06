@@ -1,5 +1,3 @@
-# Module Development
-
 This is a guide to developing modules for the public-micropython-iot-platform.
 
 ## Creating a Module
