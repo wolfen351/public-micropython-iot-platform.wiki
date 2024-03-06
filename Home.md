@@ -5,7 +5,7 @@ Here you will find some additional documentation on how to use this platform to 
 Please see contents below:
 
 - [Home](Home)
-- [Getting Started](GettingStarted)
+- [Getting Started](Getting Started)
 - [Module Development](Module-Development)
 - [Profiles](Profiles)
 - [Web UI](Web-UI)
