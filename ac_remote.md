@@ -3,11 +3,19 @@ The `ac_remote` module is designed to remote control an air conditioner. It load
 # UI
 The UI looks like this:
 
+![background](https://github.com/wolfen351/public-micropython-iot-platform/assets/5477547/4adecef0-8fa3-4298-8dd5-026804b77b1d)
+The numbers are overlaid over the basic screen.
 
-The user can select the mode, and the temperature.
+The user can select the mode, and the temperature by tapping the screen.
 
-# Pinout
+# Hardware / Pinout
 
+The hardware I used when developing this module was this screen, designed for the D1 Mini: https://www.aliexpress.com/item/32919729730.html
 
+"TFT 2.4 Touch Shield V1.0.0 for LOLIN (WEMOS) D1 mini 2.4" inch 320X240 SPI Touch Screen ILI9341 XPT2046"
+
+I used a S2 Mini as the main controller: https://www.wemos.cc/en/latest/s2/s2_mini.html
 
 # Configuration
+
+At the moment there are no config options for this module. All the pins are hardcoded. 
