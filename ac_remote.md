@@ -37,3 +37,11 @@ The main point of this module is to provide telemetry about what the user's pref
             "ac_setpoint": self.setpoint
         }
         return telemetry
+
+# Commands supported
+
+This module processes commands to allow the user to update the ac information via another interface (e.g. Home Assistant). The commands supported are:
+
+* `/current_temp/<number>` - This updates the "current" temperature display on the UI. The number is a string representation like /current_temp/13.5
+* `/ac_mode/<mode>` - This updates the mode, and moves the green line on the UI to the relevant mode. Supported modes: `OFF`, `HEAT`, `DRY`, `COOL`
+* `/ac_setpoint/<number>` - This updates the "selected" temperature display on the UI. The number is a string representation like /ac_setpoint/13.5
