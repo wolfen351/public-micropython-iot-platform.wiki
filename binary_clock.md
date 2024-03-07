@@ -4,6 +4,9 @@ The `binary_clock` module is designed to display the time in a binary format. It
 
 The UI looks like this:
 
+![20240307_164201](https://github.com/wolfen351/public-micropython-iot-platform/assets/5477547/ea58f663-d5e4-4192-b4ff-709d11fb4258)
+
+
 The user can tap the screen to show and hide the decimal representation of the time that is shown underneath.
 
 # Time source
@@ -35,6 +38,8 @@ The hardware I used when developing this module was this screen, designed for th
 I used a S2 Mini as the main controller: https://www.wemos.cc/en/latest/s2/s2_mini.html
 
 I 3d printed a case to hold the screen: [Thingiverse Link](https://www.thingiverse.com/thing:4768766)
+
+
 
 # Configuration
 
