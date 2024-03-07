@@ -16,6 +16,10 @@ The hardware I used when developing this module was this screen, designed for th
 
 I used a S2 Mini as the main controller: https://www.wemos.cc/en/latest/s2/s2_mini.html
 
+I 3d printed a case to hold the screen: [Thingiverse Link](https://www.thingiverse.com/thing:4768766)
+
+
+
 # Configuration
 
 At the moment there are no config options for this module. All the pins are hardcoded. 
