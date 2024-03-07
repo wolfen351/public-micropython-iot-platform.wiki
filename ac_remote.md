@@ -38,7 +38,15 @@ The main point of this module is to provide telemetry about what the user's pref
         }
         return telemetry
 
-# Commands supported
+# Telemetry consumed
+
+This module consumes no telemetry from other modules.
+
+# Commands provided
+
+This module does not provide any commands to other modules. It only provides telemetry about the internal state.
+
+# Commands consumed
 
 This module processes commands to allow the user to update the ac information via another interface (e.g. Home Assistant). The commands supported are:
 
