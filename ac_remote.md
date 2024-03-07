@@ -18,6 +18,9 @@ I used a S2 Mini as the main controller: https://www.wemos.cc/en/latest/s2/s2_mi
 
 I 3d printed a case to hold the screen: [Thingiverse Link](https://www.thingiverse.com/thing:4768766)
 
+![20240307_134126](https://github.com/wolfen351/public-micropython-iot-platform/assets/5477547/ee49e668-32dc-4cbf-a6f7-31d6b1ebdeca)
+
+![20240307_134108](https://github.com/wolfen351/public-micropython-iot-platform/assets/5477547/95666078-f79c-453f-893a-ec02ecf7017d)
 
 
 # Configuration
