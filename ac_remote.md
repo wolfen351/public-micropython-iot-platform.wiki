@@ -26,3 +26,14 @@ I 3d printed a case to hold the screen: [Thingiverse Link](https://www.thingiver
 # Configuration
 
 At the moment there are no config options for this module. All the pins are hardcoded. 
+
+# Telemetry provided
+
+The main point of this module is to provide telemetry about what the user's preference is on `ac_mode` and `ac_setpoint`. It provides these as telemetry on each cycle.
+
+    def getTelemetry(self):
+        telemetry = {
+            "ac_mode": self.mode,
+            "ac_setpoint": self.setpoint
+        }
+        return telemetry
