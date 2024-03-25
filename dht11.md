@@ -15,9 +15,9 @@ https://hobbycomponents.com/shields/868-wemos-d1-mini-dht-temphum-shield
 The submodule I used is the DHT11 sensor from here: https://www.velleman.eu/products/view/?id=435536 
 
 The pinout is as follows:
-GND -> GND
-VCC -> 3.3V
-DOUT -> D4
+* GND -> GND
+* VCC -> 3.3V
+* DOUT -> GPIO 16 (D4 on D1 Mini)
 
 Surely not my best soldering! But here is an image of it anyway :)
 
