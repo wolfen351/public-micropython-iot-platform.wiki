@@ -13,7 +13,12 @@ The pinout is as follows:
 
 * GND -> GND
 * VCC -> 3.3V
-* DOUT -> D4
+* DOUT -> GPIO 16 on the S2 Mini (D4 on D1 Mini) 
+
+I used this shield that comes pre soldered for the D1 Mini, but is pin compatible with the S2 Mini: https://nettigo.eu/products/dht22-shield-for-wemos-d1-mini
+
+Here is an image of it:
+![Shield Image](https://nettigo.eu/system/images/2686/original.JPG?1511868396)
 
 I used a S2 Mini as the main controller: https://www.wemos.cc/en/latest/s2/s2_mini.html
 
