@@ -4,7 +4,7 @@ The `four_relay` module is designed to expose the functionality of the 4 built i
 
 The 4 relays are displayed on the web UI like this:
 
-![four relay ui](./modules/four_relay.png)
+![four relay ui](./modules/four_relay_ui.png)
 
 # Hardware / Pinout
 
