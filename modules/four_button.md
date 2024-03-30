@@ -43,6 +43,7 @@ The `commandsOff` key is an array of commands that are sent when the button is r
 
 The commands are sent to the command queue and can be consumed by other modules.
 
+Currently the pinout (GPIO pins 34, 35, 36, 39) is hardcoded and cannot be changed via configuration.
 
 # Telemetry provided
 
