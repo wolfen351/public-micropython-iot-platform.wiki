@@ -4,7 +4,7 @@ The `four_button` module is designed to expose the functionality of the 4 built 
 
 The 4 buttons are displayed on the UI like this:
 
-( Image missing, to be added later )
+![4 buttons ui](./modules/four_button_ui.png)
 
 # Hardware / Pinout
 
