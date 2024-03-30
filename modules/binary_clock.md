@@ -41,6 +41,40 @@ I 3d printed a case to hold the screen: [Thingiverse Link](https://www.thingiver
 
 ![310735729-ee49e668-32dc-4cbf-a6f7-31d6b1ebdeca](https://github.com/wolfen351/public-micropython-iot-platform/assets/5477547/0691c37b-24d2-42bd-aba3-1e2f04178449)
 
+It was difficult to map the pins for the D1 Mini to the S2 mini for this screen display unit! 
+
+SPI1 baud rate: 
+* 60000000 - High speed for drawing - This worked (unreliably) up to 100000000, but 60M was stable.
+* 2000000 - Low speed for touch
+
+I needed to reset the SPI1 baud rate to slow after drawing to allow the touch to work.
+
+Here is the pin-out for the screen on the S2 Mini (ESP32):
+
+* GPIO0 -> Display - RST 
+* GPIO5 -> Display - CS
+* GPIO7 -> SPI1 - SCK
+* GPIO9 -> SPI1 - MISO
+* GPIO11 -> SPI1 - MOSI
+* GPIO12 -> Display - DC
+* GPIO18 -> Touch - CS
+
+Here is the official pinout for the D1 Mini (ESP8266): (Copied from: https://www.wemos.cc/en/latest/d1_mini_shield/tft_2_4.html)
+
+TFT refers to the display. TS refers to the touchscreen.
+
+D1 mini | GPIO | Shield
+-- | -- | --
+NC*(D1/D2/D3/D4) | NC*(5/4/0/2) | TFT_LED
+RST*(D1/D3/D4)) | RST*(5/0/2) | TFT_RST
+D8 | 15 | TFT_DC
+D7 | 13 | MOSI
+D6 | 12 | MISO
+D5 | 14 | SCK
+D0 | 16 | TFT_CS
+D3*(D1/D2/D4) | 0*(5/4/2) | TS_CS
+
+
 
 # Configuration
 
