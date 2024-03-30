@@ -13,7 +13,8 @@ The hardware is usually already soldered to the main board. This is designed to 
 Here is the board I was using for this: 
 * https://www.aliexpress.com/item/1005003153036762.html?gatewayAdapt=Msite2Pc
 
-![board image](four_button_hardware.png)
+![board image](./modules/four_button_hardware.png)
+
 
 For example the esp32r4 board has the following pinout:
 
