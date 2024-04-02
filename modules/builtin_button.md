@@ -23,6 +23,7 @@ The `pin` key is the GPIO pin that the button is connected to.
 Image from the S2 Mini:
 ![image](https://github.com/wolfen351/public-micropython-iot-platform/assets/5477547/352fd684-1946-47ba-9d5b-74bfaebbfe4e)
 
+S2 Mini documentation: https://www.wemos.cc/en/latest/s2/s2_mini.html 
 
 # Telemetry provided
 
