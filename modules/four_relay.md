@@ -1,4 +1,4 @@
-The `four_relay` module is designed to expose the functionality of the 4 built in relays on the esp32r4 development board. It allows the relays to be controlled via anything that can send commands (other modules, mqtt, web ui, home assistant etc).
+The `four_relay` module is designed to expose the functionality of the 4 built in relays on the esp32r4v3 development board. It allows the relays to be controlled via anything that can send commands (other modules, mqtt, web ui, home assistant etc).
 
 # UI
 
