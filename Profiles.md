@@ -11,7 +11,8 @@ Profiles are stored in the `profiles` folder. You can create a new profile by co
     "activeModules": ["basic", "mqtt", "ota", "thingsboard", "web", "wifi", "gps", "homeassistant"],
     "cpuSpeed": 160000000,
     "statusLedPin": 3
-}```
+}
+```
 
 ### Common Fields
 
