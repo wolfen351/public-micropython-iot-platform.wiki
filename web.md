@@ -31,13 +31,12 @@ The Web module uses preferences stored in `prefs.json` for configuration:
 - **Status LED**: Controlled by the `web.statusLedEnabled` preference.
 
 ### Example Configuration:
-```json
-{
-  "web": {
-    "name": "MyDevice",
-    "statusLedEnabled": true
-  }
-}```
+   {
+      "web": {
+        "name": "MyDevice",
+        "statusLedEnabled": true
+      }
+   }
 
 # Telemetry Provided
 The Web module provides the following telemetry data:
