@@ -20,13 +20,16 @@ No specific hardware or pinout configuration is required for the OTA module.
 # Telemetry Consumed 
 - None.
 
-# Commands Provided 
+# Methods Provided 
 - `load_ota_cfg()`: Loads the OTA configuration from `profile.json`.
 - `check_for_updates(version_check=True)`: Checks for available updates and downloads them if necessary.
 - `force_update()`: Forces an update regardless of the current version.
 - `install_new_firmware(quiet=False)`: Installs the downloaded firmware.
 - `check_free_space(min_free_space)`: Checks if there is enough free space for the update.
 - `local_version()`: Retrieves the current firmware version.
+
+# Commands Provided
+- None. This is called via the wifi module, from the web and from MQTT. It is referenced directly via code and does not use the command system.
 
 # Commands Consumed 
 - None.
