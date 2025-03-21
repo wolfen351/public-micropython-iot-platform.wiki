@@ -22,7 +22,7 @@ This module displays a virtual LED strip remote on a touchscreen and handles use
     - Touch chip select: `cs=Pin(18)`.
 
 This image is displayed to the user:
-
+![Remote Image](https://github.com/wolfen351/public-micropython-iot-platform/blob/main/modules/ledstrip_remote/backgroundsmall.png)
 
 # Telemetry Provided 
 - `colorRGB`: Current RGB color in the format `R,G,B`.
