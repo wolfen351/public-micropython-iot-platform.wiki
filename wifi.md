@@ -1,4 +1,12 @@
-The `wifi` module is designed to expose the functionality of the built in wifi to the Web UI, so that the wifi details can be configured. It also runs a captive AP portal if there is no wifi configured, or the board is unable to reach the configured wifi. It also runs the OTA process on startup and when commanded by the ui or a mqtt command.
+The  module handles the built-in Wi-Fi functionality of ESP-based boards. It integrates with the Web UI for configuration and management. Additionally, it supports a captive AP (Access Point) portal and runs OTA (Over-The-Air) updates when triggered.
+
+# Features
+
+* Wi-Fi Configuration: Exposes Wi-Fi details for configuration through the Web UI.
+* Captive Portal: Automatically activates if no Wi-Fi is configured or if the board cannot connect to the configured network
+* OTA Updates: Executes OTA processes during startup or when triggered by the UI or MQTT commands.
+
+
 
 # UI
 
@@ -13,20 +21,28 @@ The configuration screen looks like this:
 
 # Hardware / Pinout
 
-This is base functionality of most ESP boards.
+The module leverages the built-in Wi-Fi capabilities found on most ESP-based boards.
 
 # Configuration
+
+The  module can be configured through the Web UI. These configuration parameters are stored in the `prefs.json` file under the `wifi` section. Below is the list of configurable parameters along with their default values:
+
+    "wifi": {
+       "ssid": "yourssid",           // Wi-Fi SSID (default: self.defaultSSID)
+       "password": "yourpassword",   // Wi-Fi password (default: self.defaultPassword)
+       "type": "DHCP",               // Connection type ("DHCP" or "Static", default: "DHCP")
+       "ip": "",                     // Static IP address (default: empty)
+       "netmask": "",                // Netmask for static IP (default: empty)
+       "gateway": ""                 // Gateway address for static IP (default: empty)
+    }
 
 This module is configured by the web ui.
 
 ![image](https://github.com/user-attachments/assets/a006b43d-4abb-4d05-9dc8-1529131246f1)
 
-The configuration info is stored in prefs.json in the section wifi:
 
-    "wifi": {
-       "ssid": "yourssid",
-       "password": "yourpassword"
-    }
+
+
 
 # Telemetry provided
 
