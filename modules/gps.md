@@ -1,35 +1,60 @@
-The `gps` module is designed to give access to a GPS module. It has a web UI that displays the current GPS coordinates, and provides telemetry for the current GPS coordinates (including # of sattellites, altitude, speed etc). It also displays the module location on Google Maps on the Web UI.
+# Overview 
+The GPS module provides functionality to parse GPS data from NMEA sentences, display telemetry, and interact with a map interface. It uses the `MicropyGPS` library for parsing and processes data through UART communication.
 
-# UI
+# Features 
+- Parses NMEA sentences (e.g., GPRMC, GPGGA, GPGLL, etc.) for GPS data.
+- Provides telemetry such as latitude, longitude, altitude, speed, course, and satellite information.
+- Displays GPS data on a web interface.
+- Includes a map interface to visualize the current location.
+- Supports logging of GPS data.
 
-The coordinates are displayed on the web UI like this:
+# UI Panel
+The GPS module includes a web-based UI panel defined in `gps_index.html`. This panel displays real-time GPS telemetry data and provides a button to access the map interface.
 
-![gps ui](./modules/gps_ui.png)
+### Panel Layout
+- **Latitude**: Displays the current latitude in decimal degrees.
+- **Longitude**: Displays the current longitude in decimal degrees.
+- **Altitude**: Displays the current altitude in meters.
+- **Date/Time**: Displays the current GPS date and time.
+- **Satellites**: Displays the number of satellites in use.
+- **Speed**: Displays the current speed in kilometers per hour and the course in degrees.
+- **Accuracy**: Displays the positional accuracy (PDOP).
+- **Map Button**: A button labeled "Map" that redirects to the `/map` route to display the current location on a map.
 
-The map is displayed on the web UI like this:
+### Map Interface
+The map interface is defined in `map.html` and uses Google Maps to display the current GPS location. The map updates every second with the latest telemetry data fetched from the `/telemetry` endpoint.
 
-![gps map](./modules/gps_map.png)
+# Additional Information
+- The map interface is accessible via the `/map` route and displays the current location using Google Maps.
+- The GPS module is implemented in `gps_control.py` and uses the `MicropyGPS` library for parsing GPS data.
+- The web interface for telemetry is defined in `gps_index.html`, and the map interface is defined in `map.html`.
 
-# Hardware / Pinout
+# Hardware / Pinout Configuration 
+- **RX Pin**: Configurable via `gps.rxPin` (default: 18).
+- **TX Pin**: Configurable via `gps.txPin` (default: 18).
+- UART communication is initialized at 9600 baud.
 
-TBC 
+# Telemetry Provided 
+- `latitude`: Latitude in decimal degrees.
+- `longitude`: Longitude in decimal degrees.
+- `altitude`: Altitude in meters.
+- `gpsdate`: Current date in `DD/MM/YYYY` format.
+- `gpstime`: Current time in `HH:MM:SS` format.
+- `satellites`: Number of satellites in use.
+- `course`: Current course in degrees.
+- `speed`: Speed in kilometers per hour.
+- `gpsaccuracy`: Positional accuracy (PDOP).
 
-# Configuration
+# Telemetry Consumed 
+None.
 
-TBC
+# Commands Provided 
+None.
 
-# Telemetry provided
+# Commands Consumed 
+None.
 
-TBC
-
-# Telemetry consumed
-
-TBC
-
-# Commands provided
-
-This module provides no commands to other modules.
-
-# Commands consumed
-
-This module consumes no commands from other modules.
+# Additional Information
+- The map interface is accessible via the `/map` route and displays the current location using Google Maps.
+- The GPS module is implemented in `gps_control.py` and uses the `MicropyGPS` library for parsing GPS data.
+- The web interface for telemetry is defined in `gps_index.html`, and the map interface is defined in `map.html`.
