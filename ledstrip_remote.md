@@ -36,6 +36,69 @@ None.
 - Color selection (red, green, blue, white, and additional colors).
 - Effects (strobe, fade, smooth).
 
+## Examples of Commands Sent
+1. **Color Selection**:
+   - If the user presses the "Blue" button, the following command is sent:
+     ```json
+     {
+       "command": "setColor",
+       "value": "0,0,255"
+     }
+     ```
+
+2. **Brightness Adjustment**:
+   - If the user increases brightness, the following command is sent:
+     ```json
+     {
+       "command": "setBrightness",
+       "value": 51
+     }
+     ```
+     (Assuming the brightness was previously at 50 and increased by 1.)
+   - If the user decreases brightness, the following command is sent:
+     ```json
+     {
+       "command": "setBrightness",
+       "value": 49
+     }
+     ```
+     (Assuming the brightness was previously at 50 and decreased by 1.)
+   - If the user presses "Off", the following command is sent:
+     ```json
+     {
+       "command": "setBrightness",
+       "value": 0
+     }
+     ```
+   - If the user presses "On", the following command is sent:
+     ```json
+     {
+       "command": "setBrightness",
+       "value": 100
+     }
+     ```
+
+3. **Effects**:
+   - If the user presses "Strobe", "Fade", or "Smooth", placeholder commands are sent (to be implemented):
+     ```json
+     {
+       "command": "setEffect",
+       "value": "strobe"
+     }
+     ```
+     ```json
+     {
+       "command": "setEffect",
+       "value": "fade"
+     }
+     ```
+     ```json
+     {
+       "command": "setEffect",
+       "value": "smooth"
+     }
+     ```
+
 # Commands Consumed 
 None.
 
