@@ -46,7 +46,7 @@ The Web module provides the following telemetry data:
 
 ## Example Telemetry
 
-   {
+    {
       "name": "MyDevice",
       "onboard/led": "Enabled"
     }
